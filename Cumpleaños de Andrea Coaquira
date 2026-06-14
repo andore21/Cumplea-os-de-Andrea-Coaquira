@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Mis 23! - Andrea Coaquira</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 100%);
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(251, 111, 146, 0.3);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            border: 2px solid #ffb3c6;
+        }
+        h1 {
+            color: #fb6f92;
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            font-family: 'Georgia', serif;
+        }
+        .age {
+            font-size: 1.5em;
+            color: #ff8fab;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .details, .gifts {
+            background: #fff0f3;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .gifts {
+            background: #f8f0fc; /* Un toque sutil lila para combinar con sus gustos */
+            border: 1px dashed #d6bbf2;
+        }
+        .details p, .gifts p {
+            margin: 8px 0;
+            font-size: 1.05em;
+        }
+        .section-title {
+            font-weight: bold;
+            color: #b185e2;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .color-preview {
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            vertical-align: middle;
+            border: 1px solid #ddd;
+        }
+        .color-lila { background-color: #d6bbf2; }
+        .color-celeste { background-color: #a8dadc; }
+        .btn {
+            display: block;
+            background: #fb6f92;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 25px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 10px rgba(251, 111, 146, 0.4);
+        }
+        .btn:hover {
+            background: #ff8fab;
+        }
+        .btn-whatsapp {
+            background: #25D366;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.4);
+        }
+        .btn-whatsapp:hover {
+            background: #20ba5a;
+        }
+        .decor {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="decor">✨ 🌸 ✨</div>
+    <h1>Andrea</h1>
+    <div class="age">¡Cumple 23 Años!</div>
+    <p>Te invito a celebrar conmigo este día tan especial. ¡No te lo puedes perder!</p>
+    
+    <div class="details">
+        <p>📅 <strong>Fecha:</strong> Lunes, 15 de Junio</p>
+        <p>⏰ <strong>Hora:</strong> 8:00 PM</p>
+        <p>✨ <strong>Dress Code:</strong> Casual Elegante</p>
+    </div>
+
+    <!-- Sección de sugerencias de regalos -->
+    <div class="gifts">
+        <div class="section-title">🎁 Sugerencias de Regalo:</div>
+        <p>👠 <strong>Zapato:</strong> Talla 37</p>
+        <p>👚 <strong>Ropa:</strong> Talla M</p>
+        <p>👖 <strong>Jean:</strong> Talla 34</p>
+        <p>🎨 <strong>Colores fav:</strong> 
+            Lila <span class="color-preview color-lila"></span> y 
+            Celeste <span class="color-preview color-celeste"></span>
+        </p>
+    </div>
+
+    <!-- Enlace directo a la ubicación -->
+    <a href="Https://maps.app.goo.gl/unnsjQrQRmTLXvLEA?g_st=ic" target="_blank" class="btn">📍 Ver Ubicación en Maps</a>
+    
+    <!-- Enlace directo al WhatsApp de Andrea -->
+    <a href="https://wa.me/51918657782?text=%C2%A1Hola%20Andrea!%20Confirmad%C3%ADsimo%20que%20voy%20a%20tu%20cumple%20%F0%9F%8E%89%F0%9F%A5%82" target="_blank" class="btn btn-whatsapp">💬 Confirmar por WhatsApp</a>
+    
+    <div class="decor">🌸 ✨ 🌸</div>
+</div>
+
+</body>
+</html>
